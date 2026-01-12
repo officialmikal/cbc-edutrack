@@ -1,0 +1,7 @@
+{
+  "name": "ElimuSmart - Kenyan CBC & JSS Management System",
+  "description": "A comprehensive school management system for Kenyan schools featuring student tracking, CBC/JSS assessment, AI-powered report cards, and financial management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
